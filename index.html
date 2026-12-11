@@ -39,6 +39,7 @@ h1{font-size:clamp(24px,3vw,32px);line-height:1.05;margin:0;font-weight:800;lett
 nav{display:flex;gap:2px;margin-top:12px;overflow-x:auto}
 nav button{border:0;background:transparent;color:rgba(255,255,255,.85);padding:10px 18px;border-radius:12px 12px 0 0;font-weight:600;min-height:44px;flex:none}
 nav button[aria-selected=true]{background:var(--bg);color:var(--ink)}
+nav .tdiv{flex:none;align-self:center;margin:0 4px 0 14px;padding-left:14px;border-left:2px solid rgba(255,255,255,.5);color:rgba(255,255,255,.75);font-size:.8em;font-weight:600;white-space:nowrap}
 main{padding:20px max(4vw,16px) 48px;max-width:1320px;margin:0 auto}
 .prompt{border:1.5px solid var(--line);border-radius:14px;padding:12px 16px;margin-bottom:16px;font-size:15px;color:var(--mute)}
 .prompt b{color:var(--ink)}
@@ -160,12 +161,13 @@ th,td{border-bottom:1px solid var(--line);padding:8px;text-align:left;vertical-a
     <div class="fsz"><button id="fsm" aria-label="字變小">A−</button><button id="fsp" aria-label="字變大">A+</button></div>
   </div>
   <nav id="tabs" role="tablist">
+    <button role="tab" data-t="tpl">寫作範本</button>
+    <button role="tab" data-t="prac">練習題</button>
+    <span class="tdiv" aria-hidden="true">試題演練｜學生作文</span>
     <button role="tab" data-t="mark">原文批改</button>
     <button role="tab" data-t="score">評分</button>
     <button role="tab" data-t="rev">修改範文</button>
     <button role="tab" data-t="common">共同問題</button>
-    <button role="tab" data-t="prac">練習題</button>
-    <button role="tab" data-t="tpl">寫作範本</button>
   </nav>
 </header>
 <main id="main"></main>
@@ -262,7 +264,7 @@ const T=[{"name": "寫作(一)", "title": "表個人看法＋實行計畫", "src
 const LV=[['劣',0,4],['差',5,9],['可',10,14],['優',15,18],['特優',19,20]];
 const esc=s=>s.replace(/&/g,'&amp;').replace(/</g,'&lt;');
 const store={get(k,d){try{const v=localStorage.getItem('ew-'+k);return v==null?d:JSON.parse(v)}catch(e){return d}},set(k,v){try{localStorage.setItem('ew-'+k,JSON.stringify(v))}catch(e){}}};
-const S={e:store.get('e',0),t:store.get('t','mark'),mode:'mark',fs:store.get('fs',21),p:store.get('p',0),tp:store.get('tp',0),tm:'s',pm:'q',on:new Set(),sp:true,sa:true,cmp:false};
+const S={e:store.get('e',0),t:store.get('t','tpl'),mode:'mark',fs:store.get('fs',21),p:store.get('p',0),tp:store.get('tp',0),tm:'s',pm:'q',on:new Set(),sp:true,sa:true,cmp:false};
 const STUS=[...new Set(E.map(x=>x.stu).filter(Boolean))];
 const inStu=(x,st)=>!x.stu||x.stu===st;
 S.s=E[S.e]&&E[S.e].stu||store.get('s',STUS[0]);if(!E[S.e])S.e=0;
