@@ -25,7 +25,7 @@
 ```
 
 ## 修改後一定要做
-把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v18`），iPad 才會抓到新版。
+把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v19`），iPad 才會抓到新版。
 
 ## 進度
 - 2026-11-24：完成兩篇（作文一 Gap Year、作文二 晚自習／假日輔導），課本出處為 p.31、p.33
@@ -47,3 +47,4 @@
 - 2026-12-11：延伸(一) 練習七與作文七對調：作文七（試題演練，pending）改為 meme vs. rage bait（hints 用 refer to／whereas／turn A into B／Only when… can we…／It is high time we + 過去式；原練習七範文存在 E 的 ref 欄位（之後改名 model 並顯示））；練習七改為圖表題（300 位學生分享方式 1/2、1/3、1/6），重寫範文、結構分析、關鍵句型；T 範例題目標籤改為練習七。另有兩份 PDF：練習七圖表題練習卷、作文七試題卷。sw 版本 v16
 - 2026-12-11：作文七加上範文給學生照著寫：E 新增 model 欄位（flow＋paras），viewPending 有 model 時在提示下面顯示「範文：照著這個架構寫」（全文＋標示句型＋逐句架構）。作文七試題卷 PDF 加第三頁範文與逐句架構。sw 版本 v17
 - 2026-12-11：延伸(一) 的「實用句型｜範本」改成作文七（meme vs. rage bait）的填空範本，跟 Grand Slam 一樣以試題演練為題：範本／逐句對照／範例都對應作文七範文（refer to、be designed to、whereas、turn A into B、The more…、It is not that…; rather、The next time you…、Rather than…、Only when… can we…、It is high time we…）。練習七（圖表題）的句型仍在練習題分頁。sw 版本 v18
+- 2026-12-11：延伸(一) 範本加繁中翻譯：T 的 paras 每列可加第 4 欄（範本中文，含 __空格__）和第 5 欄（範例句中文）。範本檢視顯示範本中文；逐句對照顯示英文範例＋中文；範例檢視在範文下方加「中文翻譯」。Grand Slam 單元沒有這兩欄，畫面不變。sw 版本 v19
