@@ -25,7 +25,7 @@
 ```
 
 ## 修改後一定要做
-把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v15`），iPad 才會抓到新版。
+把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v16`），iPad 才會抓到新版。
 
 ## 進度
 - 2026-11-24：完成兩篇（作文一 Gap Year、作文二 晚自習／假日輔導），課本出處為 p.31、p.33
@@ -44,3 +44,4 @@
 - 2026-12-11：練習題新增練習七「讓人笑 vs. 讓人生氣的網路內容」（改編自 Enjoy English 05/14 Posting Ennui、rage bait、05/21 Memes）：第一段用寫作(五) p.38 描述經驗句型，第二段用寫作(一) p.30 表態＋實行計畫句型；範文約 210 words，融入雜誌 Key Words（come across、be flooded with、exposure、genuine、amusing、relatable）。sw 版本 v13
 - 2026-12-11：導覽改成「單元優先」：最上排是寫作(一)～(六) 單元按鈕（標題下方顯示「目前單元」），下面分頁都只顯示該單元的內容。內容區上方有單元列：練習題列出該單元的練習（依 type 的第一個「寫作(X)」歸類，練習七歸寫作(五)）；原文批改／評分／修改範文有 S1／S2 切換＋該單元作文（E 依題目「課本 p.31/33/35/37/39/41」自動對應單元）；共同問題全單元共用。sw 版本 v14
 - 2026-12-11：單元分兩類：「Grand Slam」寫作(一)～(六)、「Enjoy English 延伸」延伸(一)（T 每筆可加 ext:true；ext 單元畫面上的「課本 p.xx」改顯示來源，「歷屆寫作範例」分頁名稱改「範例文章」）。新增完整單元 延伸(一)｜現象分析：趨勢＋原因＋回應（素材：Enjoy English 05/14 Posting Ennui、English Highlights 分數用法、rage bait、05/21 Memes），刻意用 Grand Slam 沒用過的句型：Have you ever noticed that…? / According to… / Half of…, compared with only… / Part of this shift comes from… / On top of that…, which explains why… / It is not that…; rather… / The biggest advantage of… is that… / That said… / After all, what matters is not… but…。內容：KEY、T（範例以作文七為題）、EX（雜誌原文三段逐句分析）＋EXM（posting ennui 自編範文）、練習七改寫（u:6，另用 refer to、whereas、turn A into B、The more…the more…、Only when… can we…、It is high time we + 過去式）、E 新增作文七 佔位（u:6，圖表題：300 位學生分享方式 1/2、1/3、1/6，自編數據）。E／PR 可用 u 欄位直接指定單元。sw 版本 v15
+- 2026-12-11：延伸(一) 練習七與作文七對調：作文七（試題演練，pending）改為 meme vs. rage bait（hints 用 refer to／whereas／turn A into B／Only when… can we…／It is high time we + 過去式；原練習七範文存在 E 的 ref 欄位，不顯示，收到學生作文時可當修改範文參考）；練習七改為圖表題（300 位學生分享方式 1/2、1/3、1/6），重寫範文、結構分析、關鍵句型；T 範例題目標籤改為練習七。另有兩份 PDF：練習七圖表題練習卷、作文七試題卷。sw 版本 v16
