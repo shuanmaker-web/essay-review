@@ -25,7 +25,7 @@
 ```
 
 ## 修改後一定要做
-把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v20`），iPad 才會抓到新版。
+把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v21`），iPad 才會抓到新版。
 
 ## 進度
 - 2026-11-24：完成兩篇（作文一 Gap Year、作文二 晚自習／假日輔導），課本出處為 p.31、p.33
@@ -49,3 +49,4 @@
 - 2026-12-11：延伸(一) 的「實用句型｜範本」改成作文七（meme vs. rage bait）的填空範本，跟 Grand Slam 一樣以試題演練為題：範本／逐句對照／範例都對應作文七範文（refer to、be designed to、whereas、turn A into B、The more…、It is not that…; rather、The next time you…、Rather than…、Only when… can we…、It is high time we…）。練習七（圖表題）的句型仍在練習題分頁。sw 版本 v18
 - 2026-12-11：延伸(一) 範本加繁中翻譯：T 的 paras 每列可加第 4 欄（範本中文，含 __空格__）和第 5 欄（範例句中文）。範本檢視顯示範本中文；逐句對照顯示英文範例＋中文；範例檢視在範文下方加「中文翻譯」。Grand Slam 單元沒有這兩欄，畫面不變。sw 版本 v19
 - 2026-12-13：加入 S1 作文五（寫作(五) p.39 挫折經驗：籃球冠軍賽輸球，14 分，13–15 可），範文用 p.38 句型。共用佔位題（不填 stu 的 pending）不刪，因為 S2 還沒交；eIn 改成：某位學生在該單元已有自己的作文時，就不再列出共用佔位題。sw 版本 v20
+- 2026-12-16：延伸(一)「實用句型｜範本」加第二份作文七範本（meme vs. rage bait）：T 每筆可加 `vlabel`（範本名稱）和 `alts`（其他範本陣列，每份有 vlabel、vnote、flow、paras，其餘欄位沿用主範本），畫面上方出現「範本一／範本二」切換。範本二結構：第一段 問句開場→經驗一（meme）→經驗二（rage bait）→歸納差別→分析原因；第二段 表態→引用事實（According to，牛津 2025 年度代表字）→做法一→做法二→讓步（That said）→結尾（After all, what matters is not… but…），範例約 265 words，含中文翻譯。sw 版本 v21
