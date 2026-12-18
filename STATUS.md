@@ -25,7 +25,7 @@
 ```
 
 ## 修改後一定要做
-把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v21`），iPad 才會抓到新版。
+把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v22`），iPad 才會抓到新版。
 
 ## 進度
 - 2026-11-24：完成兩篇（作文一 Gap Year、作文二 晚自習／假日輔導），課本出處為 p.31、p.33
@@ -50,3 +50,4 @@
 - 2026-12-11：延伸(一) 範本加繁中翻譯：T 的 paras 每列可加第 4 欄（範本中文，含 __空格__）和第 5 欄（範例句中文）。範本檢視顯示範本中文；逐句對照顯示英文範例＋中文；範例檢視在範文下方加「中文翻譯」。Grand Slam 單元沒有這兩欄，畫面不變。sw 版本 v19
 - 2026-12-13：加入 S1 作文五（寫作(五) p.39 挫折經驗：籃球冠軍賽輸球，14 分，13–15 可），範文用 p.38 句型。共用佔位題（不填 stu 的 pending）不刪，因為 S2 還沒交；eIn 改成：某位學生在該單元已有自己的作文時，就不再列出共用佔位題。sw 版本 v20
 - 2026-12-16：延伸(一)「實用句型｜範本」加第二份作文七範本（meme vs. rage bait）：T 每筆可加 `vlabel`（範本名稱）和 `alts`（其他範本陣列，每份有 vlabel、vnote、flow、paras，其餘欄位沿用主範本），畫面上方出現「範本一／範本二」切換。範本二結構：第一段 問句開場→經驗一（meme）→經驗二（rage bait）→歸納差別→分析原因；第二段 表態→引用事實（According to，牛津 2025 年度代表字）→做法一→做法二→讓步（That said）→結尾（After all, what matters is not… but…），範例約 265 words，含中文翻譯。sw 版本 v21
+- 2026-12-18：新增第三類單元「學測模考」（T 每筆可加 `mock:true`，同時保留 ext:true；上排出現「學測模考」群組，範例文章的逐句分析改成分析自編範文）。第一個模考單元「第7回｜看圖寫作：兩種旅遊地點」（u:7，題目出自第7回學測模考 第參部分 二；兩張圖以文字描述：A 山頂歡呼的登山客、B 海邊躺椅放鬆）。內容：KEY 重點五條；T 範本一（圖 A → 圖 B → 歸納；選山）＋範本二（共同點開場 → In sharp contrast；選海），都有繁中翻譯；EX＋EXM 範文（第二段選第三種類型「古鎮老街／鹿港」）與逐句分析；PR 練習八（跟團 vs. 自助旅行，看圖）；E 作文八 佔位（pending，不填 stu）。句型刻意跟 Grand Slam 寫作(六)、延伸(一) 不同：In Picture A, we can see… / With + O + p.p. / Picture B, on the other hand, presents… / While A…, B… / If I had to pick…, I would go for… / What I love most about… is… / It was… that… / Not only does…, but it also… / leave sb with… / There is nothing like V-ing。sw 版本 v22
