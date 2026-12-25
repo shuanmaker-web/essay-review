@@ -25,7 +25,7 @@
 ```
 
 ## 修改後一定要做
-把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v23`），iPad 才會抓到新版。
+把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v24`），iPad 才會抓到新版。
 
 ## 進度
 - 2026-11-24：完成兩篇（作文一 Gap Year、作文二 晚自習／假日輔導），課本出處為 p.31、p.33
@@ -52,3 +52,4 @@
 - 2026-12-16：延伸(一)「實用句型｜範本」加第二份作文七範本（meme vs. rage bait）：T 每筆可加 `vlabel`（範本名稱）和 `alts`（其他範本陣列，每份有 vlabel、vnote、flow、paras，其餘欄位沿用主範本），畫面上方出現「範本一／範本二」切換。範本二結構：第一段 問句開場→經驗一（meme）→經驗二（rage bait）→歸納差別→分析原因；第二段 表態→引用事實（According to，牛津 2025 年度代表字）→做法一→做法二→讓步（That said）→結尾（After all, what matters is not… but…），範例約 265 words，含中文翻譯。sw 版本 v21
 - 2026-12-18：新增第三類單元「學測模考」（T 每筆可加 `mock:true`，同時保留 ext:true；上排出現「學測模考」群組，範例文章的逐句分析改成分析自編範文）。第一個模考單元「第7回｜看圖寫作：兩種旅遊地點」（u:7，題目出自第7回學測模考 第參部分 二；兩張圖以文字描述：A 山頂歡呼的登山客、B 海邊躺椅放鬆）。內容：KEY 重點五條；T 範本一（圖 A → 圖 B → 歸納；選山）＋範本二（共同點開場 → In sharp contrast；選海），都有繁中翻譯；EX＋EXM 範文（第二段選第三種類型「古鎮老街／鹿港」）與逐句分析；PR 練習八（跟團 vs. 自助旅行，看圖）；E 作文八 佔位（pending，不填 stu）。句型刻意跟 Grand Slam 寫作(六)、延伸(一) 不同：In Picture A, we can see… / With + O + p.p. / Picture B, on the other hand, presents… / While A…, B… / If I had to pick…, I would go for… / What I love most about… is… / It was… that… / Not only does…, but it also… / leave sb with… / There is nothing like V-ing。sw 版本 v22
 - 2026-12-18：第7回單元的「實用句型｜範本」加上「實用詞彙」（T 可加 `tvoc`：[[組名,[[英,中],…]],…]，顯示在範本／逐句對照／範例三種檢視的最上方）：登山・山景、海邊・度假、其他類型、感受・收穫各 8 個。完整範文（無空格，約 287 words）就是「範例」檢視。另有 A4 講義 PDF（題目＋模考原圖＋重點＋詞彙＋完整範文），因含模考原圖沒有放進公開的 repo。sw 版本 v23
+- 2026-12-25：加入 S2 作文八（第7回模考 兩種旅遊地點，u:7，10 分，9–11 可下緣），範文用第7回範本一句型＋課本 p.30 列點句型。共用佔位題保留，因為 S1 還沒交。COMMON 新增「一句話只能有一個主要動詞」。sw 版本 v24
