@@ -25,7 +25,7 @@
 ```
 
 ## 修改後一定要做
-把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v24`），iPad 才會抓到新版。
+把 `sw.js` 第一行的版本號往上加（目前 `essay-review-v25`），iPad 才會抓到新版。
 
 ## 進度
 - 2026-11-24：完成兩篇（作文一 Gap Year、作文二 晚自習／假日輔導），課本出處為 p.31、p.33
@@ -53,3 +53,6 @@
 - 2026-12-18：新增第三類單元「學測模考」（T 每筆可加 `mock:true`，同時保留 ext:true；上排出現「學測模考」群組，範例文章的逐句分析改成分析自編範文）。第一個模考單元「第7回｜看圖寫作：兩種旅遊地點」（u:7，題目出自第7回學測模考 第參部分 二；兩張圖以文字描述：A 山頂歡呼的登山客、B 海邊躺椅放鬆）。內容：KEY 重點五條；T 範本一（圖 A → 圖 B → 歸納；選山）＋範本二（共同點開場 → In sharp contrast；選海），都有繁中翻譯；EX＋EXM 範文（第二段選第三種類型「古鎮老街／鹿港」）與逐句分析；PR 練習八（跟團 vs. 自助旅行，看圖）；E 作文八 佔位（pending，不填 stu）。句型刻意跟 Grand Slam 寫作(六)、延伸(一) 不同：In Picture A, we can see… / With + O + p.p. / Picture B, on the other hand, presents… / While A…, B… / If I had to pick…, I would go for… / What I love most about… is… / It was… that… / Not only does…, but it also… / leave sb with… / There is nothing like V-ing。sw 版本 v22
 - 2026-12-18：第7回單元的「實用句型｜範本」加上「實用詞彙」（T 可加 `tvoc`：[[組名,[[英,中],…]],…]，顯示在範本／逐句對照／範例三種檢視的最上方）：登山・山景、海邊・度假、其他類型、感受・收穫各 8 個。完整範文（無空格，約 287 words）就是「範例」檢視。另有 A4 講義 PDF（題目＋模考原圖＋重點＋詞彙＋完整範文），因含模考原圖沒有放進公開的 repo。sw 版本 v23
 - 2026-12-25：加入 S2 作文八（第7回模考 兩種旅遊地點，u:7，10 分，9–11 可下緣），範文用第7回範本一句型＋課本 p.30 列點句型。共用佔位題保留，因為 S1 還沒交。COMMON 新增「一句話只能有一個主要動詞」。sw 版本 v24
+- 2026-12-29：新增 Grand Slam 單元「寫作(七)｜信函寫作」（課本 p.42–43），插在寫作(六) 之後（T／KEY／EX／EXM 索引 6）；延伸(一) 的 u 由 6 改 7、第7回由 7 改 8，`CN` 加「七」。內容：KEY、T 範本（範例＝只寫校園安全）、EX 課本請願書逐句分析（只放句型與中文重點）、EXM 自編請願信（免洗餐具）、PR 練習九（申請夏令營志工）、E 作文九 佔位（不填 stu）。課本 p.42 最後一句 I look forward to hearing from your prompt response 不自然，app 改為 I look forward to your prompt response。
+- 2026-12-29：加入 S1 作文六（圖書館，12.5 分，12–13 可）和 S1 作文九（給校長的信，12 分，11–13 可；題目要求一件問題，學生寫了三件）。COMMON 新增「V-ing 開頭卻沒有主要動詞」「不可數名詞加了 s 或 many」。
+- 書信版面：E 可加 `fmt`（每段 'l'／''／'r'）；`rev`、EXM 的段落開頭寫 `@l `（稱謂靠左）或 `@r `（敬語署名靠右）；T／PR 可加 `open`（稱謂）和 `close`（[敬語, 署名]）。sw 版本 v25
